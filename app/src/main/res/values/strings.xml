@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TargetDana</string>
+    <string name="slogan">Rencanakan target, capai impian.</string>
+    <string name="version_text">Versi 1.0</string>
+
+    <string name="tab_beranda">Beranda</string>
+    <string name="tab_target">Target</string>
+    <string name="tab_setoran">Setoran</string>
+    <string name="tab_pengingat">Pengingat</string>
+    <string name="tab_profil">Profil</string>
+    <string name="tab_tentang">Tentang</string>
+</resources>

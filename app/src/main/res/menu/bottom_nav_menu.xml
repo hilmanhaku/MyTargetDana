@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_beranda"
+        android:icon="@drawable/ic_home"
+        android:title="@string/tab_beranda" />
+    <item
+        android:id="@+id/nav_target"
+        android:icon="@drawable/ic_target"
+        android:title="@string/tab_target" />
+    <item
+        android:id="@+id/nav_setoran"
+        android:icon="@drawable/ic_setoran"
+        android:title="@string/tab_setoran" />
+    <item
+        android:id="@+id/nav_pengingat"
+        android:icon="@drawable/ic_reminder"
+        android:title="@string/tab_pengingat" />
+    <item
+        android:id="@+id/nav_profil"
+        android:icon="@drawable/ic_profile"
+        android:title="@string/tab_profil" />
+</menu>

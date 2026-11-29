@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "154237831297",
+    "firebase_url": "https://mycrudft-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "mycrudft",
+    "storage_bucket": "mycrudft.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154237831297:android:e0f4150ceba81bd6e7e580",
+        "android_client_info": {
+          "package_name": "com.example.mycrudfoto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-dSc1Upq_44XaiA4lM2qeBKgSF0Fdrn0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154237831297:android:7c0eebde98dc2a10e7e580",
+        "android_client_info": {
+          "package_name": "com.example.mytargetdana"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-dSc1Upq_44XaiA4lM2qeBKgSF0Fdrn0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

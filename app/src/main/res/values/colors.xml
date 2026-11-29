@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary_teal">#007A78</color>
+    <color name="primary_teal_dark">#005B59</color>
+    <color name="primary_teal_light">#E6F4F1</color>
+
+    <color name="accent_orange">#D97706</color>
+    <color name="accent_orange_light">#FEF3C7</color>
+
+    <color name="bg_light">#F8F9FA</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="border_gray">#E5E7EB</color>
+    <color name="danger_red">#EF4444</color>
+
+    <!-- Target Tag Colors -->
+    <color name="tag_teal">#007A78</color>
+    <color name="tag_blue">#2563EB</color>
+    <color name="tag_purple">#7C3AED</color>
+    <color name="tag_orange">#C2410C</color>
+    <color name="tag_pink">#BE123C</color>
+</resources>
